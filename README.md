@@ -11,13 +11,13 @@ Built as a learning/prototyping project. (not optimized for production scale.)
 3. **Embed** — chunks are encoded with a `sentence-transformers` model (`all-MiniLM-L6-v2` by default) and stored as normalized vectors in memory.
 4. **Retrieve** — a query is embedded and compared to every chunk via cosine similarity; the top-k chunks above a similarity threshold are kept.
 
-   Cosine similarity between a query vector $q$ and a chunk vector $c$ is defined as:
+Cosine similarity between a query vector `q` and a chunk vector `c` is:
 
-   $$
-   \text{cosine\_similarity}(q, c) = \frac{q \cdot c}{\lVert q \rVert \, \lVert c \rVert} = \frac{\sum_{i=1}^{n} q_i c_i}{\sqrt{\sum_{i=1}^{n} q_i^2} \, \sqrt{\sum_{i=1}^{n} c_i^2}}
-   $$
-
-   Since chunk embeddings are pre-normalized at index build time ($\lVert c \rVert = 1$), retrieval at query time reduces to a single dot product $q \cdot c$.
+```text
+cosine_similarity(q, c) = (q · c) / (||q|| × ||c||)
+                        = Σ(qᵢ × cᵢ) / (√Σ(qᵢ²) × √Σ(cᵢ²))
+```
+   Since chunk embeddings are pre-normalized at index build time ($\|c\| = 1$), retrieval at query time reduces to a single dot product $q \cdot c$.
 5. **Generate** — the retrieved chunks are stuffed into a system-prompted context, and a local instruction-tuned LLM (`Qwen2.5-0.5B-Instruct` by default) generates a short, context-only answer.
 
 ## Project structure
