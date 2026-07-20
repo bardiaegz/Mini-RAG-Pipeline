@@ -1,0 +1,28 @@
+1. EXECUTIVE OVERVIEW
+Aetheris Technologies (hereafter referred to as "the Company") is a global provider of cloud-native data orchestration, industrial IoT monitoring systems, and enterprise communication middleware. Founded on March 14, 2016, and headquartered in Seattle, Washington, Aetheris operates at the intersection of high-throughput data pipelines and automated edge analytics. The Company’s primary mission is to democratize real-time stream processing for medium to large-scale enterprises, enabling rapid data-driven decision-making without the overhead of maintaining legacy infrastructure.
+
+2. CORPORATE HISTORY AND MILESTONES
+The Company was founded by Dr. Evelyn Sterling, a former research lead at the Pacific Northwest National Laboratory, and Marcus Vance, a systems architect from the enterprise cloud sector. 
+
+* Fiscal Year 2016: Aetheris Technologies was incorporated as a Delaware C-Corporation. The initial seed funding of $1.5 million was secured from Horizon Ventures to develop the core runtime engine, initially codenamed "Project Boreas."
+* Fiscal Year 2018: The Company launched its flagship product, AetherFlow Enterprise (Version 1.0), and secured $12 million in Series A funding led by BlueRidge Capital. A second office was established in Boston, Massachusetts, to focus on sales and developer relations.
+* Fiscal Year 2021: Aetheris expanded its footprint internationally by establishing Aetheris EMEA Ltd. in London, United Kingdom, and securing $45 million in Series B funding. During this year, the company introduced the "SentryShield" IoT security framework.
+* Fiscal Year 2024: Aetheris acquired Solas Analytics, a Dublin-based startup specializing in predictive machine learning models, for $18.5 million. This acquisition led to the development of the OmniLink SDK and integrated predictive maintenance pipelines.
+* Fiscal Year 2025: The company officially surpassed 500 enterprise customers globally, reporting an annual recurring revenue (ARR) of $78.2 million, representing a 34% year-over-year growth.
+
+3. GLOBAL OFFICES & INFRASTRUCTURE
+Aetheris operates under a hybrid physical-remote infrastructure model. The company maintains three major regional hubs:
+* North America Headquarters (NAHQ): 1201 Third Avenue, Seattle, WA 98101. This facility houses the executive team, primary engineering units, and corporate legal counsel.
+* EMEA Headquarters (EMEA-HQ): 25 Canada Square, Canary Wharf, London, E14 5LB, United Kingdom. This office manages European operations, localized compliance (including GDPR auditing), and regional customer success.
+* APAC Regional Hub (APAC-HQ): 1-chome, Shibakoen, Minato City, Tokyo 105-0011, Japan. Opened in Q3 of 2024, this office manages localization, marketing, and technical support for East Asian and Oceanic enterprise clients.
+
+4. CORPORATE GOVERNANCE AND LEADERSHIP
+The operational and strategic direction of Aetheris Technologies is overseen by the Board of Directors and an Executive Leadership Team:
+* Chief Executive Officer (CEO): Dr. Evelyn Sterling. Dr. Sterling oversees long-term product vision, investor relations, and global R&D direction.
+* Chief Technology Officer (CTO): Marcus Vance. Vance directs the core engineering divisions, infrastructure architecture, and security compliance groups.
+* Chief Financial Officer (CFO): Sarah Jenkins (joined in August 2022). Jenkins manages corporate treasury, global tax compliance, and mergers and acquisitions.
+* VP of Human Resources: Clara Bowman. Bowman oversees talent acquisition, global compensation frameworks, and employee relations policies.
+* VP of Product Strategy: Rajesh Gupta. Gupta manages the lifecycle of the AetherFlow and SentryShield product suites.
+
+5. SUSTAINABILITY AND CORPORATE RESPONSIBILITY
+In 2023, Aetheris committed to a Net-Zero Carbon Initiative, aiming to offset 100% of its operational emissions—including cloud data center usage—by December 31, 2028. The company partners with carbon-neutral cloud providers and sponsors reforestation projects in the Pacific Northwest to mitigate its secondary carbon footprint. Additionally, Aetheris allocates 1.5% of its annual net profits to the "Aetheris STEM Foundation," which provides academic scholarships to underrepresented students pursuing degrees in computer science and data engineering.

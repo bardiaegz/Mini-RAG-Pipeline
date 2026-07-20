@@ -1,0 +1,53 @@
+This catalog outlines the core products developed and supported by Aetheris Technologies. It serves as the authoritative source for software versioning, pricing structures, hardware requirements, and licensing tiers.
+
+--------------------------------------------------------------------------------
+PRODUCT 1: AetherFlow Enterprise
+--------------------------------------------------------------------------------
+* Current Version: v3.2.4 (Released February 10, 2026)
+* Description: A high-throughput, low-latency data orchestration platform designed to process event streams in real time. It enables organizations to build robust data pipelines, transform payload structures on-the-fly, and route structured and unstructured data to multiple downstream storage systems.
+* Key Features:
+  - Backpressure Management: Dynamic scaling of internal buffers to prevent message loss during traffic spikes.
+  - Schemaless Transformation: JSON, XML, Avro, and Protobuf payloads can be converted via a declarative YAML interface.
+  - High-Availability Clustering: Native active-active clustering supporting active session replication.
+* Deployment Requirements:
+  - Minimum CPU: 4 Cores x86_64 or ARM64 architecture.
+  - Minimum RAM: 16 GB DDR4 (32 GB recommended for production workloads).
+  - Operating System: Enterprise Linux (RHEL 8+, Rocky Linux 9+, Ubuntu 22.04 LTS).
+  - Storage: SSD storage with at least 500 MB/s sequential write performance for transaction logging.
+* Licensing Tiers:
+  - Standard Tier: $499/node/month. Limited to 100,000 events per second (EPS) per node. Standard email support (24-hour SLA).
+  - Professional Tier: $1,299/node/month. Uncapped throughput. Support includes 8/5 phone and ticket access (4-hour critical issue SLA).
+  - Enterprise Tier: Custom pricing. Includes multi-region clustering, private tenant deployment, and 24/7/365 dedicated TAM (Technical Account Manager) support with a guaranteed 30-minute response time.
+
+--------------------------------------------------------------------------------
+PRODUCT 2: SentryShield IoT
+--------------------------------------------------------------------------------
+* Current Version: v2.1.0 (Released November 15, 2025)
+* Description: A specialized security agent designed to protect edge-computing devices and industrial IoT hubs from unauthorized access, firmware tampering, and network anomalies.
+* Key Features:
+  - Lightweight Architecture: Written in optimized Rust, requiring less than 45 MB of RAM at peak utilization.
+  - Zero-Trust Network Access (ZTNA): Establishes encrypted, outbound-only mTLS tunnels back to the corporate gateway.
+  - Anomalous Behavior Detection: Uses localized ML heuristics to block unusual serial port activity or rogue API requests.
+* Hardware Compatibility:
+  - Processor: ARM Cortex-A series, MIPS, or x86 (minimum 800 MHz clock speed).
+  - Memory: 128 MB RAM (256 MB recommended).
+  - Disk Space: 50 MB read-only storage partition for firmware, 10 MB writable partition for local log buffers.
+* Pricing:
+  - $4.50 per active device per month (billed annually). Discounts apply for deployments exceeding 10,000 active endpoints.
+
+--------------------------------------------------------------------------------
+PRODUCT 3: OmniLink SDK
+--------------------------------------------------------------------------------
+* Current Version: v1.1.2 (Released January 22, 2026)
+* Description: A multi-language developer kit designed to integrate custom software projects seamlessly with AetherFlow and SentryShield systems.
+* Supported Languages:
+  - Go (v1.19 and higher)
+  - Rust (v1.70 and higher)
+  - TypeScript / Node.js (v18 and higher)
+  - Python (v3.10 and higher)
+* Key Capabilities:
+  - Automated Connection Pooling: Handles thread-safe connection caching and exponential backoff retry logic.
+  - End-to-End Encryption (E2EE): Payloads are encrypted at the client level before transit utilizing AES-256-GCM.
+* Pricing:
+  - Open-Source / Free: Community-supported edition. Included with all AetherFlow tiers.
+  - Commercial Support Plan: $250/developer seat/month. Includes direct engineer-to-engineer slack channel assistance and priority bug patching.

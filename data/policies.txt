@@ -1,0 +1,33 @@
+This document outlines key workplace policies, travel guidelines, and cybersecurity expectations for all employees of Aetheris Technologies. Failure to adhere to these guidelines may result in disciplinary action.
+
+1. HYBRID WORK AND CORE HOURS (Policy #HR-201)
+Aetheris Technologies operates on a hybrid office model. 
+* Workspace Designation: Employees are classified as either "Office-Based," "Hybrid," or "Fully Remote." 
+* Hybrid Requirements: Employees designated as Hybrid must work from their designated regional office at least two (2) days per week. Tuesdays and Thursdays are designated as "Core Collaboration Days" during which in-office attendance is strongly encouraged for all local personnel.
+* Core Hours: Regardless of geographic location or workspace designation, all employees must be available for synchronous communication and meetings during the Core Hours of 10:00 AM to 3:00 PM in their local office's timezone (PST/EST/GMT/JST).
+
+2. PAID TIME OFF (PTO) AND LEAVE POLICY (Policy #HR-202)
+* Accrual: Full-time employees accrue Paid Time Off at a rate of 1.67 days per month, totaling twenty (20) business days of PTO per calendar year.
+* Request Protocol: PTO requests must be submitted through the HR portal (Workday) at least ten (12) business days in advance for requests exceeding three consecutive days. Requests for shorter durations require a minimum of forty-eight (48) hours' notice.
+* PTO Rollover: Employees may roll over a maximum of five (5) unused PTO days into the next calendar year. Any additional accrued, unused PTO beyond five days will be forfeited on December 31st, unless local labor laws dictate otherwise. Rollover days must be fully utilized by March 31st of the new calendar year.
+
+3. TRAVEL AND EXPENSE REIMBURSEMENT (Policy #FIN-305)
+All business-related travel must be pre-approved by the department head and submitted through the Concur travel portal.
+* Flights: For domestic flights under six (6) hours in duration, employees must book Economy or Premium Economy class. Business class is permitted only for international flights exceeding six (6) hours of continuous flight time.
+* Lodging: Lodging expenses are capped at $250 USD per night (or local currency equivalent) in standard metropolitan areas, and up to $350 USD per night in high-cost tier-1 metropolitan areas (e.g., San Francisco, New York, Tokyo, London).
+* Daily Meal Allowance (Per Diem): Daily food expenses are reimbursed based on a maximum daily allowance of $75 USD. Individual meals are capped as follows:
+  - Breakfast: Up to $15.00
+  - Lunch: Up to $20.00
+  - Dinner: Up to $40.00
+* Receipt Requirements: Itemized receipts must be provided for all individual expense claims exceeding $25.00 USD. Receipts are not required for transactions under $25.00, with the exception of lodging and rental cars, which always require full documentation.
+
+4. CYBERSECURITY AND DATA PROTECTION (Policy #IT-401)
+To protect intellectual property and maintain compliance with SOC 2 Type II and GDPR standards, all employees must adhere to the following IT protocols:
+* Password Complexity: System passwords must be at least fourteen (14) characters long and include at least one uppercase letter, one lowercase letter, one numeric digit, and one special character (e.g., !, @, #, $, %).
+* Password Rotation: Passwords must be rotated every ninety (90) calendar days. Reuse of the previous six (6) passwords is prohibited.
+* Multi-Factor Authentication (MFA): MFA must be enabled on all corporate accounts, utilizing application-based push notifications (e.g., Okta Verify) or hardware keys (e.g., YubiKey). SMS-based MFA is strictly prohibited.
+* Device Security: Corporate-issued laptops must never be left unattended in public spaces. Hard drives must be encrypted using FileVault (macOS) or BitLocker (Windows). Connecting to public, unsecured Wi-Fi networks without an active corporate VPN (GlobalProtect) is a tier-1 security violation.
+* Data Classification: 
+  - Level 1 (Public): Safe for external distribution.
+  - Level 2 (Internal): For internal employee use; contains non-sensitive operational details.
+  - Level 3 (Restricted): Contains personally identifiable information (PII), proprietary source code, or unreleased financial data. Access is strictly granted on a need-to-know basis and requires VP-level approval.

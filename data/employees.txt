@@ -1,0 +1,106 @@
+This directory contains records for select key personnel across core engineering, product management, and administrative divisions. Use these profiles to verify reporting structures, skills, and current project assignments.
+
+--------------------------------------------------------------------------------
+RECORD ID: EMP-2016-001
+Name: Dr. Evelyn Sterling
+Title: Chief Executive Officer & Co-Founder
+Department: Executive Office
+Email: evelyn.sterling@aetheris.com
+Office Location: Seattle (HQ)
+Hire Date: March 14, 2016
+Direct Reports: Marcus Vance (CTO), Sarah Jenkins (CFO), Clara Bowman (VP of HR), Rajesh Gupta (VP of Product)
+Biography: Dr. Sterling holds a Ph.D. in Distributed Systems from the University of Washington. She spent eight years conducting high-performance computing research before founding Aetheris.
+Core Competencies: Distributed Consensus, Strategic Planning, Investor Relations, Cryptographic Protocols.
+Current Projects: Corporate expansion planning for APAC markets; oversight of the 2027 Net-Zero Initiative.
+
+--------------------------------------------------------------------------------
+RECORD ID: EMP-2016-002
+Name: Marcus Vance
+Title: Chief Technology Officer & Co-Founder
+Department: Engineering
+Email: marcus.vance@aetheris.com
+Office Location: Seattle (HQ)
+Hire Date: March 14, 2016
+Direct Reports: Dr. Aris Thorne (Principal Architect), Helena Rostova (Director of DevOps)
+Biography: Vance was formerly a Principal Systems Architect at Amazon Web Services. He holds 14 patents in dynamic load balancing and message-queue optimization.
+Core Competencies: Rust, Go, Kubernetes, Bare-Metal Virtualization, Network Topology.
+Current Projects: Architecture definition for the upcoming "AetherFlow Enterprise v4.0" microkernel rewrite.
+
+--------------------------------------------------------------------------------
+RECORD ID: EMP-2019-045
+Name: Dr. Aris Thorne
+Title: Principal Architect (Core Runtime)
+Department: Engineering
+Email: aris.thorne@aetheris.com
+Office Location: Seattle (HQ)
+Hire Date: October 1, 2019
+Reports To: Marcus Vance (CTO)
+Direct Reports: None
+Core Competencies: C++, Rust, gRPC, Linux Kernel Optimization, eBPF telemetry.
+Current Projects: Designing zero-copy memory drivers for the SentryShield IoT interface.
+Notes: Primary technical point of contact for low-level performance bottlenecks.
+
+--------------------------------------------------------------------------------
+RECORD ID: EMP-2021-112
+Name: Helena Rostova
+Title: Director of DevOps & Cloud Infrastructure
+Department: Infrastructure
+Email: helena.rostova@aetheris.com
+Office Location: London (EMEA-HQ)
+Hire Date: April 15, 2021
+Reports To: Marcus Vance (CTO)
+Direct Reports: David Kim (Senior SRE), Sofia Alves (Cloud Engineer)
+Core Competencies: Terraform, AWS, Azure, CI/CD pipelines, Prometheus, ArgoCD.
+Current Projects: Migrating internal CI/CD pipelines from Jenkins to GitHub Actions; implementing multi-region failover automation.
+
+--------------------------------------------------------------------------------
+RECORD ID: EMP-2022-089
+Name: Sarah Jenkins
+Title: Chief Financial Officer
+Department: Finance & Treasury
+Email: sarah.jenkins@aetheris.com
+Office Location: Seattle (HQ)
+Hire Date: August 22, 2022
+Reports To: Dr. Evelyn Sterling (CEO)
+Direct Reports: Thomas Moreau (Head of Corporate Accounting)
+Core Competencies: Corporate Finance, GAAP, SOX Compliance, Mergers & Acquisitions, Financial Forecasting.
+Current Projects: Integrating accounting pipelines of the recently acquired Solas Analytics entity; prepping audits for FY2026.
+
+--------------------------------------------------------------------------------
+RECORD ID: EMP-2023-204
+Name: David Kim
+Title: Senior Site Reliability Engineer (SRE)
+Department: Infrastructure
+Email: david.kim@aetheris.com
+Office Location: London (EMEA-HQ)
+Hire Date: February 1, 2023
+Reports To: Helena Rostova (Director of DevOps)
+Direct Reports: None
+Core Competencies: Kubernetes (EKS), Go, Python, Terraform, Chaos Engineering, Grafana.
+Current Projects: Mitigating latency anomalies in the European cluster of AetherFlow Cloud; optimizing auto-scaling groups to reduce monthly AWS compute spend.
+
+--------------------------------------------------------------------------------
+RECORD ID: EMP-2024-301
+Name: Sofia Alves
+Title: Cloud Security Engineer
+Department: Infrastructure / Security
+Email: sofia.alves@aetheris.com
+Office Location: London (EMEA-HQ)
+Hire Date: September 10, 2024
+Reports To: Helena Rostova (Director of DevOps)
+Direct Reports: None
+Core Competencies: IAM Security, HashiCorp Vault, Kubernetes Network Policies, ISO 27001 Compliance, Python.
+Current Projects: Implementing dynamic secrets rotation via HashiCorp Vault across all staging environments; auditing security baselines for GDPR compliance in London databases.
+
+--------------------------------------------------------------------------------
+RECORD ID: EMP-2025-012
+Name: Kenji Sato
+Title: Senior Developer Advocate (APAC)
+Department: Developer Relations / Marketing
+Email: kenji.sato@aetheris.com
+Office Location: Tokyo (APAC-HQ)
+Hire Date: January 15, 2025
+Reports To: Rajesh Gupta (VP of Product Strategy)
+Direct Reports: None
+Core Competencies: Technical Writing, JavaScript/TypeScript, Community Engagement, Go.
+Current Projects: Creating localized technical tutorials and documentation for the OmniLink SDK in Japanese; organizing developer meetups in Tokyo and Seoul.

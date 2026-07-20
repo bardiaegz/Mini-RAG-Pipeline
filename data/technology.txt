@@ -1,0 +1,36 @@
+This document provides a highly technical overview of the production environments, software frameworks, databases, and deployment pipelines utilized by Aetheris Technologies to run its cloud services and internal applications.
+
+1. TECHNOLOGY STACK OVERVIEW
+The Aetheris platform is built entirely upon a containerized, cloud-native microservices architecture. Our technology stack is strictly managed to balance operational stability with low-latency execution.
+
+* Frontend Frameworks:
+  - Core Customer Console: React (v18.3) written in TypeScript, built with Vite, and managed via Tailwind CSS. State management is handled through Zustand.
+  - Public Marketing Assets: Next.js (v14.1) deployed on Vercel for server-side rendering and search engine optimization.
+
+* Backend Microservices:
+  - High-Throughput Services: Go (v1.22). All network-heavy, API gateways, and asynchronous event consumers are implemented in Go due to its lightweight runtime and green-thread scheduler.
+  - Compute-Intensive Engines: Rust (v1.78). Used for core crypto operations, SentryShield IoT firmware, and the AetherFlow serialization engine, ensuring zero-cost abstractions and predictable memory utilization.
+  - Machine Learning & Analytics: Python (v3.11). Used inside the Solas Analytics engine to handle batch pipeline training with PyTorch and Pandas.
+
+* Database & Storage Tier:
+  - Transactional Database: PostgreSQL (v16.1) managed via Amazon RDS. We utilize physical read-replicas in a multi-availability zone (Multi-AZ) setup to handle high read volumes.
+  - Time-Series Database: TimescaleDB extension on PostgreSQL. Used to record millions of telemetry metrics generated from SentryShield IoT hubs.
+  - Caching and Session Store: Redis Enterprise (v7.2). Configured as an in-memory cluster to hold active user sessions, API rate-limiting buckets, and temporary message queues.
+  - Object Storage: Amazon S3 (Simple Storage Service). Used to store cold data archives, system log bundles, and database snapshot backups. Lifecycle policies transition data older than 90 days to S3 Glacier Flexible Retrieval.
+
+2. INFRASTRUCTURE & ORCHESTRATION
+All resources are hosted on Amazon Web Services (AWS) across three primary geographical regions: us-west-2 (Oregon), eu-west-1 (Ireland), and ap-northeast-1 (Tokyo).
+* Cluster Management: Amazon Elastic Kubernetes Service (EKS) running Kubernetes (v1.29). Workers run on a mix of AWS Graviton3 (ARM64) EC2 instances to optimize compute-to-cost performance.
+* Infrastructure-as-Code (IaC): Terraform (v1.7). All infrastructure—including VPC networks, subnets, security groups, database instances, and EKS clusters—must be declared via Terraform templates. Manual infrastructure provisioning via the AWS Web Console is blocked by IAM permissions.
+* Configuration Management: HashiCorp Vault is deployed within its own secure VPC to handle encryption keys, certificates, API tokens, and transactional database credentials. Pods fetch credentials at launch time via the Vault Agent Sidecar injection pattern.
+
+3. CI/CD DEPLOYMENT PIPELINE
+Code deployment is completely automated via GitHub Actions and ArgoCD, adopting a strict GitOps model.
+* Phase 1: Linting and Unit Testing: Triggered on every pull request. Go services run golangci-lint and 'go test'; Rust projects run 'cargo clippy' and 'cargo test'.
+* Phase 2: Security Scans: Dynamic analysis is executed using SonarQube. Docker containers are scanned for known vulnerabilities (CVEs) using Trivy prior to push.
+* Phase 3: Artifact Generation: Docker images are compiled using multi-stage builds to minimize image footprint. Verified images are pushed to Amazon Elastic Container Registry (ECR) and tagged with the git commit SHA.
+* Phase 4: GitOps Deployment: ArgoCD monitors our environment-specific GitHub configuration repositories (Staging, Production). Once a deployment manifest is updated with a new image SHA, ArgoCD automatically syncs and performs a rolling upgrade (RollingUpdate deployment strategy) on the EKS cluster, targeting a zero-downtime deployment.
+
+4. COMPLIANCE & MONITORING ARCHITECTURE
+* Observability: We utilize the Prometheus and Grafana stack to collect and display application metrics. Log aggregation is managed through Grafana Loki, while tracing is handled via OpenTelemetry sent to a Jaeger backend.
+* SLA Commitments: Aetheris Cloud services commit to a 99.95% monthly uptime SLA. Incident alerts are routed via PagerDuty to on-call engineering teams if API error rates exceed a 0.05% threshold over a rolling 5-minute window.
